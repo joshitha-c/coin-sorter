@@ -1,4 +1,4 @@
-<img width="865" height="332" alt="image" src="https://github.com/user-attachments/assets/92cd5d3b-994c-49cb-a9eb-92bc8b655623" />## hrs spent: 1.5
+## hrs spent: 1.5
 # date: 17/12
 ### Journal0:
 in this part,i worked on creating the main enclosure of the mechanical coin sorter in Fusion360. I designed the overall body with a compact shape and added separate components for the front and rear, side panels and base.i also created space for the transparent inspection window and planned the internal layout for the coin hopper, sorting mechanism, crank and five collection drawers.i kept the design simple but gave it a proper product look so that all the remaining mechanical parts can fit inside the enclosure in the upcoming phases.
