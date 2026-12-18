@@ -5,7 +5,7 @@ in this part,i worked on creating the main enclosure of the mechanical coin sort
 <img width="553" height="612" alt="image" src="https://github.com/user-attachments/assets/1383589c-808b-4292-a9ea-f84bf0a75521" />
 <img width="792" height="581" alt="image" src="https://github.com/user-attachments/assets/3e7aeaf7-b313-4924-b332-ac4fbc736d13" />
 <img width="652" height="591" alt="image" src="https://github.com/user-attachments/assets/ce5db33e-33b6-497d-9cbd-53c71f3d49e6" />
-## hrs spent: 1
+## hrs spent: 1.25
 # date: 17/12
 ### Journal1:
 in this part,i designed the coin hopper for the mechanical coin sorter in fusion 360. i created a wide top opening with sloped inner walls so that the coins can move towards the bottom outlet.i also added a removable cover, mounting brackets and an outlet guide to connect it with the feeding mechanism.i kept the hopper as a separate component and made sure it fits properly on the main enclosure.
@@ -18,7 +18,7 @@ in this part,i worked on the coin feeding mechanism for the sorter.i created a r
 <img width="428" height="563" alt="image" src="https://github.com/user-attachments/assets/eda37f1d-2d75-4d18-9ba0-f3268cb54aec" />
 <img width="226" height="477" alt="image" src="https://github.com/user-attachments/assets/fce0c97b-90da-4300-b454-ae9258883eb7" />
 <img width="880" height="475" alt="image" src="https://github.com/user-attachments/assets/c6cd4159-b1f0-4e1d-8b4e-306ca059cd59" />
-## hrs spent: 1
+## hrs spent: 1.5
 # date: 17/12
 ### Journal3:
 in this part, i had worked on creating the coin sorting track in Fusion 360.idesigned an inclined track with different sized openings to separate ₹1, ₹2 and ₹5 coins based on their diameters.i also added side rails to guide the coins, separate channels to collect them and a bypass for ₹10 and ₹20 coins.finally,positioned the sorting assembly after the feeding mechanism and checked that everything fits properly inside the machine.
