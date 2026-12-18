@@ -1,4 +1,4 @@
-<img width="1541" height="698" alt="image" src="https://github.com/user-attachments/assets/64a8a950-406c-48eb-9b2f-be4489649a37" />## hrs spent: 1.5
+<img width="865" height="332" alt="image" src="https://github.com/user-attachments/assets/92cd5d3b-994c-49cb-a9eb-92bc8b655623" />## hrs spent: 1.5
 # date: 17/12
 ### Journal0:
 in this part,i worked on creating the main enclosure of the mechanical coin sorter in Fusion360. I designed the overall body with a compact shape and added separate components for the front and rear, side panels and base.i also created space for the transparent inspection window and planned the internal layout for the coin hopper, sorting mechanism, crank and five collection drawers.i kept the design simple but gave it a proper product look so that all the remaining mechanical parts can fit inside the enclosure in the upcoming phases.
@@ -40,4 +40,7 @@ in this part,i worked on designing the coin collection system for the sorter.i c
 ## hrs spent: 1.5
 # date: 18/12
 ### Journal6:
-in this block,i had worked on assembling all the parts of the mechanical coin sorter in Fusion.i brought together the hopper,feeding mechanism,sorting tracks, weight based separator and the five collection drawers.i also set up the required joints for the moving parts and checked their movement.finally, i inspected the complete assembly for alignment issues, collisions and coin movement to make sure all the components fit together properly.
+in this block,i had added the colors for the box and then i had worked on assembling all the parts of the mechanical coin sorter in Fusion.i brought together the hopper,feeding mechanism,sorting tracks, weight based separator and the five collection drawers.i also set up the required joints for the moving parts and checked their movement.finally, i inspected the complete assembly for alignment issues, collisions and coin movement to make sure all the components fit together properly.
+<img width="633" height="662" alt="image" src="https://github.com/user-attachments/assets/48d43edf-21cd-4427-937f-414ec06ca89a" />
+<img width="865" height="332" alt="image" src="https://github.com/user-attachments/assets/99609835-17e0-4691-b8cf-9ee00b3e5587" />
+
