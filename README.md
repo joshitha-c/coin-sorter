@@ -38,7 +38,30 @@ This is a mechanical coin sorter designed in Fusion 360. It is a manually operat
 | Inspection Window | Allows viewing of the internal mechanism | 1 |
 
 ## Bill of Materials
-
+| item | Qantity | price | link to buy |
+|---|---|---|---|
+| PetG filament silver grey | 850grams | 5.84$ | https://zbotic.in/product/3dz-petg-pro-filament-silver-grey-1-75mm-1kg/ |
+| PetG filament slate grey | 687grams | 8.28$ | https://zbotic.in/product/3dz-petg-slate-grey-filaments/ |
+| PetG filament grey | 1220grams | 17.91$ | https://www.moglix.com/3idea-1kg-175mm-grey-petg-3d-printer-filament/mp/msnl5gl7elwyk4 |
+| PetG filament light gray | 220grams | 1.72$ | https://www.indianhobbycenter.com/products/numakers-petg-hs-filament-light-gray-1-75-mm-1-kg |
+| PetG filament royal blue | 105grams | 0.84$ | https://zbotic.in/product/numakers-petg-hs-filament-royal-blue/ |
+| PetG filament ultramarine blue | 72grams | 0.49$ | https://zbotic.in/product/3dz-petg-pro-filament-ultramarine-blue-1-75mm-1kg/ |
+| PetG filament teal | 67grams | price on request | https://www.cart2india.com/3d-printing-filament/cctree-petg-filament-175mm-dimensional-accuracy-003mm-1kg-spool22lbs-less-stringing-good-layer-adhesion-high-toughness-3d-printing-filament-fit-most-3d-printers-teal/00000000004393551144 |
+| PetG filament black | 45grams | 0.95$ | https://www.flipkart.com/esun-3d-petg-black-filament-1kg-2-2lb-1-75mm-solid-printer/p/itm557274389850f |
+| PetG filament sky blue | 44grams | 0.47$ | https://zbotic.in/product/dream-polymer-petg-pro-sky-blue-filaments/ |
+| PLA filament gold | 5grams | 0.05$ | https://www.flipkart.com/3ideatechnology-3idea-pla-filament-gold-gross-weight-1kg-1-75mm-printer/p/itm051b9f96e5bcc |
+| Clear acrylic sheet 3mm 12x12 inch | 1pc | 4.16$ | https://magicdrop.in/drops/acrylic-sheet |
+| 8mm SS304 steel rod | 1pc | price on request | https://lntsufin.com/product/viraj-8-mm-ss-round-bars-304-astm/16922-4403 |
+| 3mm SS304 steel rod 1000mm | 1pc | price on request | https://lntsufin.com/product/jindal-ss-304-3-mm-stainless-steel-round-bars-1000-mm/17155-65 |
+| 4mm and 6mm SS steel rod | 1pc each | price on request | https://lntsufin.com/product/jindal-ss-316-8-mm-stainless-steel-round-bars-6-m/17240-8793 |
+| M3 brass heat set inserts | 50pcs pack (20 used) | 4.57$ | https://robu.in/product/m3x12-mm-brass-insert-50pcs |
+| M3 socket head screw kit 6/8/10/12mm | 100pcs pack (14 used) | 3.59$ | https://zbotic.in/product/100pcs-m3-129-grade-alloy-steel-hex-bolt-socket-head-cap-screws-kits/ |
+| M3 x 20mm bolt and nut set | 20pcs pack (18 used) | price on request | https://st.robu.in/?p=56019 |
+| M3 x 30mm socket head screw | 75pcs pack (4 used) | 5.42$ | https://www.moglix.com/rpi-shop-m3x30mm-full-thread-allen-socket-head-cap-screw-pack-of-75/mp/msnekpq28qyy52 |
+| PTFE adhesive tape | 1roll | 5.47$ | https://m.indiamart.com/harshdeepindustries/adhesive-tapes.html |
+| Nut assortment M3 to M10 | 300pcs kit | 6.76$ | https://in.element14.com/c/fasteners-mechanical/fasteners-fixings/assortments-kits |
+| Fevikwik gel instant glue | 3grams | 0.53$ | https://www.flipkart.com/fevikwik-gel-3-gm-instant-glue-repair-adhesive/p/itm4dc169a742059 |
+| **total** | | **67.05$ + rods + teal filament + M3x20 set** | |
 
 ## Assembly
 
