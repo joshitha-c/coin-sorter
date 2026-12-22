@@ -1,6 +1,6 @@
 # Coin Sorter
 
-This is a mechanical coin sorter designed in Fusion 360. It is a manually operated machine that sorts Indian ₹1, ₹2, ₹5, ₹10 and ₹20 coins into five separate collection compartments. The machine uses a rotating disc to feed coins individually, an inclined sorting track to separate coins based on their diameter, and a mechanical weighing mechanism to distinguish ₹10 and ₹20 coins. It has a custom designed enclosure with a top-mounted hopper, side crank, transparent inspection window and five removable drawers at the bottom.
+This is a mechanical coin sorter designed in Fusion 360. It is a manually operated machine that sorts Indian ₹1, ₹2, ₹5, ₹10 and ₹20 coins into five separate collection compartments. The machine uses a rotating disc to feed coins individually, an inclined sorting track to separate coins based on their diameter, and a mechanical weighing mechanism to distinguish ₹10 and ₹20 coins. It has a custom designed enclosure with a top-mounted hopper, side crank, transparent inspection window and five removable drawers at the bottom.https://www.printables.com/model/1964692-coin-sorter
 
 ## Features
 
